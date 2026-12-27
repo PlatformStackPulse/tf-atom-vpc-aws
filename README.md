@@ -24,7 +24,7 @@ Terraform atom that creates a single AWS Virtual Private Cloud (VPC) network, la
 
 ```hcl
 module "vpc" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-vpc-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-vpc-aws.git?ref=v1.2.1"
 
   namespace  = "eg"
   stage      = "prod"
